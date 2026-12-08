@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:id="@android:id/icon"
+        android:layout_width="48.0dip"
+        android:layout_height="48.0dip"
+        android:layout_marginTop="24.0dip"
+        android:layout_marginBottom="8.0dip" />
+    <TextView
+        android:textSize="18.0sp"
+        android:textColor="@color/os_text_primary_color"
+        android:ellipsize="end"
+        android:gravity="center_horizontal"
+        android:id="@android:id/title"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8.0dip"
+        android:layout_marginHorizontal="44.0dip"
+        android:textFontWeight="@integer/OSSemiBoldWeight" />
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24.0dip"
+        android:maxLines="3"
+        android:minLines="1"
+        android:textAlignment="center"
+        android:layout_marginHorizontal="16.0dip">
+        <TextView
+            android:gravity="center_horizontal"
+            android:id="@android:id/summary"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAlignment="center" />
+        <TextView
+            android:textColor="?os_brand_primary"
+            android:id="@id/click_more_text"
+            android:focusable="true"
+            android:clickable="true"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView
+    android:textSize="@dimen/os_fontsize_subhead"
+    android:textColor="?os_text_info"
+    android:gravity="center"
+    android:paddingTop="2.0dip"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/os_flipper_layout_text_padding_lr"
+    xmlns:android="http://schemas.android.com/apk/res/android" />

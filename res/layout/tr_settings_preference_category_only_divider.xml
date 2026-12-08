@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <View
+        android:background="@color/tr_overlay_color_stub_1"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/tr_overlay_stub_19"
+        android:layout_marginTop="@dimen/tr_overlay_stub_20"
+        android:layout_marginBottom="@dimen/tr_overlay_stub_21"
+        android:layout_marginStart="?trItemMarginStart"
+        android:layout_marginEnd="?trItemMarginStart" />
+</LinearLayout>

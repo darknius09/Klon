@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:background="?android:selectableItemBackground"
+    android:clipToPadding="false"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:baselineAligned="false"
+    android:minHeight="@dimen/tr_global_item_min_height"
+    android:layout_marginHorizontal="?trItemMarginHorizontal"
+    android:paddingHorizontal="?trItemPaddingHorizontal"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:gravity="start|center"
+        android:orientation="horizontal"
+        android:id="@android:id/icon_frame"
+        android:layout_width="wrap_content"
+        android:layout_height="fill_parent"
+        android:minWidth="@dimen/tr_preference_icon_min_width"
+        android:paddingEnd="@dimen/tr_preference_icon_padding_end"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <androidx.preference.internal.PreferenceImageView
+            android:id="@android:id/icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:maxHeight="@dimen/tr_preference_icon_size"
+            app:maxWidth="@dimen/tr_preference_icon_size" />
+    </LinearLayout>
+    <RelativeLayout
+        android:gravity="center_vertical"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:minHeight="@dimen/tr_global_item_min_height"
+        android:layout_marginEnd="16.0dip"
+        android:paddingVertical="@dimen/tr_preference_category_divider_textview_fontsize"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@android:id/widget_frame"
+        app:layout_constraintStart_toEndOf="@android:id/icon_frame"
+        app:layout_constraintTop_toTopOf="parent">
+        <TextView
+            android:textAppearance="?android:textAppearanceListItem"
+            android:ellipsize="marquee"
+            android:id="@android:id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxWidth="268.0dip"
+            android:minWidth="236.0dip"
+            android:singleLine="true"
+            android:textAlignment="viewStart" />
+        <TextView
+            android:textAppearance="?android:textAppearanceListItemSecondary"
+            android:id="@android:id/summary"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/tr_preference_summary_margin_top"
+            android:maxWidth="268.0dip"
+            android:minWidth="236.0dip"
+            android:maxLines="10"
+            android:layout_below="@android:id/title"
+            android:textAlignment="viewStart"
+            android:layout_alignStart="@android:id/title" />
+    </RelativeLayout>
+    <com.transsion.settings.SwitchInterceptorLinearLayout
+        android:gravity="end|center"
+        android:orientation="vertical"
+        android:id="@android:id/widget_frame"
+        android:layout_width="wrap_content"
+        android:layout_height="fill_parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

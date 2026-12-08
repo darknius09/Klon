@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:id="@id/topPanel"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:gravity="start|center"
+        android:orientation="horizontal"
+        android:id="@id/title_template"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:layout_gravity="center_vertical"
+            android:id="@android:id/icon"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/os_search_icon_vector"
+            android:paddingStart="@dimen/os_dialog_padding_left_right"
+            android:paddingEnd="@dimen/os_dialog_padding_left_right" />
+        <TextView
+            android:gravity="start|center"
+            android:id="@id/alertTitle"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:textAlignment="viewStart"
+            android:paddingStart="@dimen/os_dialog_padding_left_right"
+            android:paddingEnd="@dimen/os_dialog_padding_left_right"
+            style="@style/os_dialog_title" />
+    </LinearLayout>
+    <android.widget.Space
+        android:id="@id/titleDividerNoCustom"
+        android:background="@color/os_dialog_divider_color"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0px" />
+</LinearLayout>

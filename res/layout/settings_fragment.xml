@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:fitsSystemWindows="false"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:com.transsionui="http://schemas.android.com/apk/res-auto">
+    <ViewStub
+        android:id="@id/loading_container_stub"
+        android:layout="@layout/loading_layout"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        com.transsionui:layout_constraintBottom_toBottomOf="parent"
+        com.transsionui:layout_constraintEnd_toEndOf="parent"
+        com.transsionui:layout_constraintStart_toStartOf="parent"
+        com.transsionui:layout_constraintTop_toTopOf="parent" />
+    <com.transsion.widgetslib.view.damping.OSDampingLayout
+        android:id="@id/content"
+        android:layout_width="fill_parent"
+        android:layout_height="0.0dip"
+        android:layout_marginTop="3.0dip"
+        com.transsionui:layout_constraintBottom_toBottomOf="parent"
+        com.transsionui:layout_constraintEnd_toEndOf="parent"
+        com.transsionui:layout_constraintStart_toStartOf="parent"
+        com.transsionui:layout_constraintTop_toBottomOf="@id/liquid_tool_bar">
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent"
+                android:paddingVertical="@dimen/margin_top_10">
+                <TextView
+                    android:textAppearance="?android:textAppearanceListItemSecondary"
+                    android:textSize="14.0sp"
+                    android:textColor="@color/emptyTextColor"
+                    android:gravity="center_vertical"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4.0dip"
+                    android:layout_marginBottom="8.0dip"
+                    android:text="@string/recommend_app"
+                    android:layout_marginHorizontal="@dimen/app_icon_size" />
+                <include
+                    android:id="@id/empty_view"
+                    android:visibility="gone"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    layout="@layout/dual_app_empty_view" />
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@id/list"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    com.transsionui:layout_constraintEnd_toEndOf="parent"
+                    com.transsionui:layout_constraintStart_toStartOf="parent"
+                    com.transsionui:layout_constraintTop_toTopOf="parent" />
+                <LinearLayout
+                    android:gravity="center_horizontal"
+                    android:layout_gravity="bottom"
+                    android:orientation="horizontal"
+                    android:id="@id/security_brand_layout"
+                    android:visibility="gone"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="32.0dip"
+                    android:layout_marginBottom="10.0dip">
+                    <ImageView
+                        android:id="@id/security_brand_iv"
+                        android:layout_width="16.0dip"
+                        android:layout_height="16.0dip"
+                        android:src="@drawable/tran_hios" />
+                    <ImageView
+                        android:layout_gravity="center_vertical"
+                        android:id="@id/security_brand_title_iv"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:src="@drawable/tran_tguard"
+                        android:layout_marginStart="4.0dip" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </com.transsion.widgetslib.view.damping.OSDampingLayout>
+    <com.transsion.widgetsliquid.effect.OSMaskFrameLayout
+        android:id="@id/mask_frame"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        com.transsionui:layout_constraintEnd_toEndOf="parent"
+        com.transsionui:layout_constraintStart_toStartOf="parent"
+        com.transsionui:layout_constraintTop_toTopOf="parent"
+        com.transsionui:os_mask_position="os_mask_position_top" />
+    <com.transsion.widgetsliquid.view.OSLiquidToolBar
+        android:id="@id/liquid_tool_bar"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        com.transsionui:layout_constraintEnd_toEndOf="parent"
+        com.transsionui:layout_constraintStart_toStartOf="parent"
+        com.transsionui:layout_constraintTop_toTopOf="parent"
+        com.transsionui:os_liquid_toolbar_title="@string/app_name" />
+</androidx.constraintlayout.widget.ConstraintLayout>

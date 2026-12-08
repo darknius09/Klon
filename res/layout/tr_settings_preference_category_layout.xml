@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center_vertical"
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/tr_divider_padding_12dp"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:textAppearance="?android:textAppearanceMedium"
+        android:textSize="@dimen/tr_overlay_stub_27"
+        android:ellipsize="end"
+        android:gravity="center_vertical"
+        android:id="@android:id/title"
+        android:scrollbars="none"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minHeight="34.0dip"
+        android:maxLines="1"
+        android:textAllCaps="false"
+        android:fontFamily="Roboto Regular"
+        android:textAlignment="viewStart"
+        android:layout_marginStart="?trItemMarginStart"
+        android:layout_marginEnd="?trItemMarginStart" />
+</LinearLayout>

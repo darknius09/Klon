@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center_vertical"
+    android:background="@drawable/tr_settings_press_primary_bg"
+    android:clipToPadding="false"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:baselineAligned="false"
+    android:minHeight="@dimen/tr_global_item_min_height"
+    android:layout_marginHorizontal="?trItemMarginHorizontal"
+    android:paddingHorizontal="?trItemPaddingHorizontal"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:gravity="start|center"
+        android:orientation="horizontal"
+        android:id="@android:id/icon_frame"
+        android:paddingTop="@dimen/tr_overlay_stub_46"
+        android:paddingBottom="@dimen/tr_overlay_stub_48"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="@dimen/tr_overlay_stub_44"
+        android:paddingStart="@dimen/tr_overlay_stub_45"
+        android:paddingEnd="@dimen/tr_overlay_stub_47">
+        <androidx.preference.internal.PreferenceImageView
+            android:id="@android:id/icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:maxHeight="@dimen/tr_overlay_stub_49"
+            app:maxWidth="@dimen/tr_overlay_stub_49" />
+    </LinearLayout>
+    <com.transsion.settings.SameHorizontalTitleSummaryLayout
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.0" />
+    <LinearLayout
+        android:gravity="end|center"
+        android:orientation="vertical"
+        android:id="@android:id/widget_frame"
+        android:layout_width="wrap_content"
+        android:layout_height="fill_parent" />
+    <LinearLayout
+        android:gravity="end|center"
+        android:orientation="vertical"
+        android:id="@id/tran_next_widget_frame"
+        android:layout_width="wrap_content"
+        android:layout_height="fill_parent">
+        <ImageView
+            android:gravity="end|center"
+            android:id="@id/tran_iv_next"
+            android:layout_width="@dimen/tr_preference_icon_next_size"
+            android:layout_height="@dimen/tr_preference_icon_next_size"
+            android:src="@drawable/tr_ic_next"
+            android:layout_marginStart="-6.0dip" />
+    </LinearLayout>
+</LinearLayout>

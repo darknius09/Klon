@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="24.0dip"
+    android:width="24.0dip"
+    android:viewportWidth="72.0"
+    android:viewportHeight="72.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <group>
+        <path
+            android:name="point0"
+            android:fillColor="?os_comp_color_tab_icon"
+            android:pathData="@string/path_point0" />
+    </group>
+    <group>
+        <path
+            android:name="point1"
+            android:fillColor="?os_comp_color_tab_icon"
+            android:pathData="@string/path_point1" />
+    </group>
+    <group>
+        <path
+            android:name="point2"
+            android:fillColor="?os_comp_color_tab_icon"
+            android:pathData="@string/path_point2" />
+    </group>
+</vector>

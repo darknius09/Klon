@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple
+    android:color="@android:color/white"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <inset
+            android:insetLeft="4.0dip"
+            android:insetRight="4.0dip"
+            android:insetBottom="8.0dip">
+            <shape
+                android:shape="oval">
+                <solid
+                    android:color="#ff31c8ce" />
+                <size
+                    android:height="56.0dip"
+                    android:width="56.0dip" />
+            </shape>
+        </inset>
+    </item>
+</ripple>

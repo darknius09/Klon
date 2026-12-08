@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.AlertDialogLayout
+    android:gravity="start|center|top"
+    android:orientation="vertical"
+    android:id="@id/parentPanel"
+    android:paddingTop="@dimen/os_dialog_default_padding_top"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        layout="@layout/tr_settings_appcompat_alert_dialog_title_layout" />
+    <FrameLayout
+        android:id="@id/contentPanel"
+        android:paddingTop="@dimen/os_dialog_message_padding_top"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <View
+            android:layout_gravity="top"
+            android:id="@id/scrollIndicatorUp"
+            android:background="?colorControlHighlight"
+            android:visibility="gone"
+            android:layout_width="fill_parent"
+            android:layout_height="1.0dip" />
+        <androidx.core.widget.NestedScrollView
+            android:id="@id/scrollView"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+                <android.widget.Space
+                    android:id="@id/textSpacerNoTitle"
+                    android:visibility="gone"
+                    android:layout_width="fill_parent"
+                    android:layout_height="8.0dip" />
+                <TextView
+                    android:textSize="@dimen/os_body_font"
+                    android:textColor="@color/os_text_secondary_color"
+                    android:id="@android:id/message"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="19.0dip"
+                    android:lineSpacingExtra="3.0sp"
+                    android:textDirection="locale"
+                    android:paddingStart="@dimen/os_dialog_padding_left_right"
+                    android:paddingEnd="@dimen/os_dialog_padding_left_right" />
+                <android.widget.Space
+                    android:id="@id/textSpacerNoButtons"
+                    android:visibility="gone"
+                    android:layout_width="fill_parent"
+                    android:layout_height="@dimen/os_dialog_divider_margin" />
+                <android.widget.Space
+                    android:id="@id/textSpacerButtons"
+                    android:visibility="gone"
+                    android:layout_width="fill_parent"
+                    android:layout_height="3.0dip" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+        <View
+            android:layout_gravity="bottom"
+            android:id="@id/contentPanel_line"
+            android:background="@color/os_dialog_divider_color"
+            android:visibility="gone"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/os_foot_bar_line_height" />
+    </FrameLayout>
+    <FrameLayout
+        android:id="@id/customPanel"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/os_dialog_padding_left_right"
+        android:paddingEnd="@dimen/os_dialog_padding_left_right">
+        <FrameLayout
+            android:id="@id/custom"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content" />
+        <View
+            android:layout_gravity="bottom"
+            android:id="@id/tran_id_dialog_divider"
+            android:background="@color/os_dialog_divider_color"
+            android:visibility="gone"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/os_foot_bar_line_height" />
+    </FrameLayout>
+    <include
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        layout="@layout/tr_settings_appcompat_alert_dialog_button_bar_layout" />
+</androidx.appcompat.widget.AlertDialogLayout>

@@ -1,0 +1,17 @@
+.class public final Landroidx/lifecycle/LifecycleCoroutineScopeImpl;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroidx/lifecycle/LifecycleEventObserver;
+.implements Lkotlinx/coroutines/CoroutineScope;
+
+
+# virtual methods
+.method public final onStateChanged(Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
+    .locals 0
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center_vertical"
+    android:background="@drawable/tr_settings_press_primary_bg"
+    android:clipToPadding="false"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:baselineAligned="false"
+    android:minHeight="@dimen/tr_global_item_min_height"
+    android:layout_marginHorizontal="?trItemMarginHorizontal"
+    android:paddingHorizontal="?trItemPaddingHorizontal"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:gravity="start|center"
+        android:orientation="horizontal"
+        android:id="@android:id/icon_frame"
+        android:paddingTop="@dimen/tr_overlay_stub_37"
+        android:paddingBottom="@dimen/tr_overlay_stub_38"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="@dimen/tr_overlay_stub_34"
+        android:paddingStart="@dimen/tr_overlay_stub_35"
+        android:paddingEnd="@dimen/tr_overlay_stub_36">
+        <androidx.preference.internal.PreferenceImageView
+            android:id="@android:id/icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:maxHeight="@dimen/tr_overlay_stub_39"
+            app:maxWidth="@dimen/tr_overlay_stub_39" />
+    </LinearLayout>
+    <com.transsion.settings.SameHorizontalTitleSummaryLayout
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.0" />
+    <LinearLayout
+        android:gravity="end|center"
+        android:orientation="vertical"
+        android:id="@android:id/widget_frame"
+        android:paddingLeft="0.0dip"
+        android:paddingRight="0.0dip"
+        android:layout_width="wrap_content"
+        android:layout_height="fill_parent"
+        android:paddingStart="0.0dip"
+        android:paddingEnd="0.0dip" />
+</LinearLayout>

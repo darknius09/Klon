@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <corners
+                android:radius="0.0dip" />
+            <solid
+                android:color="@color/tr_os_small_card_pressed_color_dytheme" />
+        </shape>
+    </item>
+</layer-list>

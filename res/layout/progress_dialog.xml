@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="horizontal"
+    android:id="@id/body"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:baselineAligned="false"
+    android:minHeight="87.0dip"
+    android:paddingStart="20.0dip"
+    android:paddingEnd="20.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar
+        android:id="@id/progress"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:max="10000"
+        android:layout_marginEnd="20.0dip"
+        style="?android:progressBarStyle" />
+    <com.transsion.widgetslib.view.LoadingView
+        android:layout_gravity="center_vertical"
+        android:layout_width="@dimen/os_loading_default_size"
+        android:layout_height="@dimen/os_loading_default_size"
+        android:layout_marginEnd="8.0dip" />
+    <TextView
+        android:textAppearance="?textAppearanceListItem"
+        android:textSize="16.0sp"
+        android:layout_gravity="center_vertical"
+        android:id="@id/message"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>

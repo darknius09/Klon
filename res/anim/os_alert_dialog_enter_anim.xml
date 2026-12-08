@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+    android:shareInterpolator="false"
+    android:ordering="sequentially"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <translate
+        android:interpolator="@anim/os_interpolator_dialog_enter_translate"
+        android:duration="250"
+        android:fromYDelta="100.0%"
+        android:toYDelta="-10.0dip" />
+    <translate
+        android:interpolator="@anim/os_interpolator_dialog_enter_translate_bounce"
+        android:duration="250"
+        android:startOffset="250"
+        android:fromYDelta="0.0"
+        android:toYDelta="10.0dip" />
+</set>

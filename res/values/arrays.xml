@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="rd_ban_bottom_rect_fragment">
+        <item>com.transsion.notification.LockNotificationScreenOnSettings</item>
+        <item>com.transsion.bluetooth.DevicePickerFragment</item>
+    </string-array>
+    <string-array name="rd_config_custom_preference">
+        <item>com.transsion.trandesign.associationmenu.AssociationMenuPreference</item>
+        <item>com.android.settingslib.widget.FooterPreference</item>
+        <item>com.android.settings.accessibility.AccessibilityFooterPreference</item>
+    </string-array>
+    <string-array name="rd_preference_without_touch_animation">
+        <item>com.android.settings.notification.VolumeSeekBarPreference</item>
+        <item>com.android.settingslib.widget.FooterPreference</item>
+        <item>com.android.settingslib.widget.IllustrationPreference</item>
+        <item>com.android.settingslib.widget.TopIntroPreference</item>
+    </string-array>
+</resources>

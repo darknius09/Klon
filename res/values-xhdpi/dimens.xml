@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="os_dialog_top_margin">126.0dip</dimen>
+    <dimen name="os_seekbar_thumb_pressed_size">22.0dip</dimen>
+    <dimen name="th_text_size_medium">16.0sp</dimen>
+</resources>

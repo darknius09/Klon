@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    android:id="@id/buttonPanel"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:fillViewport="true"
+    android:scrollIndicators="bottom|top"
+    style="?buttonBarStyle"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.ButtonBarLayout
+        android:gravity="bottom"
+        android:orientation="horizontal"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layoutDirection="locale">
+        <LinearLayout
+            android:gravity="bottom"
+            android:orientation="horizontal"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layoutDirection="locale">
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:gravity="bottom"
+                android:orientation="horizontal"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layoutDirection="locale"
+                style="@style/dialogBtnLayoutStyle">
+                <Button
+                    android:id="@android:id/button2"
+                    android:layout_width="0.0dip"
+                    android:layout_height="@dimen/os_dialog_button_height"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintHorizontal_chainStyle="spread_inside"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toLeftOf="@android:id/button3"
+                    app:layout_constraintTop_toTopOf="parent"
+                    style="@style/DialogButtonStyle_Negative" />
+                <View
+                    android:layout_gravity="center"
+                    android:id="@id/view_divider"
+                    android:background="@color/os_fill_weaker_xos"
+                    android:layout_width="@dimen/os_dimen_dialog_button_ver_divider_line_width"
+                    android:layout_height="@dimen/os_dimen_dialog_button_ver_divider_line_height"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintHorizontal_chainStyle="spread_inside"
+                    app:layout_constraintLeft_toRightOf="@android:id/button3"
+                    app:layout_constraintRight_toLeftOf="@android:id/button1"
+                    app:layout_constraintTop_toTopOf="parent" />
+                <Button
+                    android:id="@android:id/button3"
+                    android:visibility="gone"
+                    android:layout_width="0.0dip"
+                    android:layout_height="@dimen/os_dialog_button_height"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toRightOf="@android:id/button2"
+                    app:layout_constraintRight_toRightOf="@android:id/button1"
+                    app:layout_constraintTop_toTopOf="parent"
+                    style="?buttonBarNegativeButtonStyle" />
+                <Button
+                    android:id="@android:id/button1"
+                    android:layout_width="0.0dip"
+                    android:layout_height="@dimen/os_dialog_button_height"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintHorizontal_chainStyle="spread_inside"
+                    app:layout_constraintLeft_toRightOf="@android:id/button3"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    style="@style/DialogButtonStyle_Positive" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+    </androidx.appcompat.widget.ButtonBarLayout>
+</ScrollView>

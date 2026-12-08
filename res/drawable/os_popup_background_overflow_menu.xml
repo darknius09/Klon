@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset
+    android:drawable="@drawable/os_popup_shadow_background"
+    android:insetLeft="16.0dip"
+    android:insetRight="6.0dip"
+    android:insetBottom="@dimen/os_popup_menu_bg_margin_bottom"
+    xmlns:android="http://schemas.android.com/apk/res/android" />

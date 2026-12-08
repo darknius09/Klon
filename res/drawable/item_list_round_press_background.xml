@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape
+            android:shape="rectangle">
+            <solid
+                android:color="?os_layer_medium" />
+            <corners
+                android:radius="@dimen/list_card_radis" />
+        </shape>
+    </item>
+    <item>
+        <shape
+            android:shape="rectangle">
+            <solid
+                android:color="@color/os_press_primary_color" />
+            <corners
+                android:radius="@dimen/list_card_radis" />
+        </shape>
+    </item>
+</layer-list>

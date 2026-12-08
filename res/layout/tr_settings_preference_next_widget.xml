@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:gravity="end|center"
+        android:id="@id/tran_iv_next"
+        android:layout_width="@dimen/tr_preference_icon_next_size"
+        android:layout_height="@dimen/tr_preference_icon_next_size"
+        android:src="@drawable/tr_ic_next"
+        android:layout_marginStart="-6.0dip" />
+</merge>

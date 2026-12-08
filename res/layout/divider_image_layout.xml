@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ImageView
+    android:id="@id/divider_view"
+    android:paddingTop="@dimen/dual_padding_vertical"
+    android:paddingBottom="@dimen/divider_view_padding_bottom"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/dual_padding_vertical"
+    android:src="@drawable/divider_line_image"
+    android:contentDescription="@null"
+    android:paddingStart="?OsContentPaddingStart"
+    android:paddingEnd="?OsContentPaddingEnd"
+    xmlns:android="http://schemas.android.com/apk/res/android" />

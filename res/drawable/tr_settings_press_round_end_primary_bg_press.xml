@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <corners
+                android:radius="@dimen/tr_preference_background_radius" />
+            <corners
+                android:topLeftRadius="0.0dip"
+                android:topRightRadius="0.0dip"
+                android:bottomLeftRadius="@dimen/tr_preference_background_radius"
+                android:bottomRightRadius="@dimen/tr_preference_background_radius" />/> <solid
+                android:color="@color/tr_os_small_card_pressed_color_dytheme" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+    android:shape="ring"
+    android:useLevel="false"
+    android:innerRadius="0.0dip"
+    android:thickness="@dimen/os_switch_thumb_radius"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid
+        android:color="?os_switch_thumb_unchecked_disable_color_attr" />
+    <size
+        android:height="?os_switch_thumb_size_attr"
+        android:width="?os_switch_thumb_size_attr" />
+</shape>

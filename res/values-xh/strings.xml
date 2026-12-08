@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="activity_loading">Loading…</string>
+    <string name="app_name">Dual App</string>
+    <string name="app_name_hios">App twin</string>
+    <string name="app_name_xos">XClone</string>
+    <string name="cancel">Khansela</string>
+    <string name="close">Vala</string>
+    <string name="delete">Clean</string>
+    <string name="delete_profile">Clear dual space</string>
+    <string name="dual_app_add">Clone app added to Home screen</string>
+    <string name="dual_app_add_fail">Failed to clone app</string>
+    <string name="dual_app_del_profile_text">Data in all cloned apps will be cleared permanently. Phone will restart</string>
+    <string name="dual_app_del_text">When off, data in the clone app will be deleted permanently</string>
+    <string name="dual_app_del_title">Turn off Dual App</string>
+    <string name="dual_app_del_toast">Clone app removed from the Home screen</string>
+    <string name="dual_app_profile_not_exist_toast">Dual space is not created</string>
+    <string name="experience_more_app">Try More Apps</string>
+    <string name="fingerprint_start">Fingerprint manager</string>
+    <string name="fingerprint_start_hint">Set fingerprints to open hidden dual apps from the Home screen</string>
+    <string name="fingerprint_start_hint_warn">When enabled, a dual app will be hidden on the Home screen. You can launch it just using the corresponding fingerprint</string>
+    <string name="fp_empty">Feature not enabled. Set a dual app first</string>
+    <string name="installing">Installing apps</string>
+    <string name="more_app">More Apps</string>
+    <string name="more_app_hint">The following apps may not have a good user experience when duplicated.</string>
+    <string name="no_dual_app">No app can be cloned for now</string>
+    <string name="not_create_dualapp">Dual App not enabled</string>
+    <string name="not_set">Not configured</string>
+    <string name="not_set_fp">Open &amp; hide with fingerprint not enabled</string>
+    <string name="profile_name">Dual Space</string>
+    <string name="profile_provision_error">Failed to create dual space</string>
+    <string name="profile_provision_error_can_not_add">Dual space limit reached. Do you want to clear the current dual space? It will restart phone</string>
+    <string name="profile_provision_error_no_space">Insufficient storage. Clear and retry</string>
+    <string name="profile_provisioning">Creating dual space…</string>
+    <string name="profile_provisioning_channel_id">Creat dual space</string>
+    <string name="profile_provisioning_hint">The first creation may take time, please wait</string>
+    <string name="recommend_app">Recommended Apps</string>
+    <string name="setted_fp">Open &amp; hide with fingerprint enabled</string>
+    <string name="settings_summary">Dual accounts for an app can be signed in to on your phone</string>
+    <string name="uninstalling">Uninstalling</string>
+</resources>
